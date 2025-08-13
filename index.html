@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+</head>
+<body>
+      <h2>Find the Largest of Three Numbers</h2>
+
+    <label>Enter first number (a): </label>
+    <input type="number" id="num1"><br><br>
+
+    <label>Enter second number (b): </label>
+    <input type="number" id="num2"><br><br>
+
+    <label>Enter third number (c): </label>
+    <input type="number" id="num3"><br><br>
+
+    <button onclick="findLargest()">Find Largest</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function findLargest() {
+            // Get input values and convert to numbers
+            let a = parseFloat(document.getElementById('num1').value);
+            let b = parseFloat(document.getElementById('num2').value);
+            let c = parseFloat(document.getElementById('num3').value);
+            let largest;
+
+            // Nested if-else to find largest
+            if (a > b) {
+                if (a > c) {'/'
+                    largest = a;
+                } else {
+                    largest = c;
+                }
+            } else {
+                if (b > c) {
+                    largest = b;
+                } else {
+                    largest = c;
+                }
+            }
+
+            // Display result
+            document.getElementById('result').textContent = "The largest number is: " + largest;
+        }
+    </script>
+    <h2>Enter a number (1-7) to get the day of the week</h2>
+
+    <label>Enter number: </label>
+    <input type="number" id="dayNumber"><br><br>
+
+    <button onclick="showDay()">Show Day</button>
+
+    <h3 id="output"></h3>
+
+    <script>
+        function showDay() {
+            let num = parseInt(document.getElementById("dayNumber").value);
+            let day;
+
+            switch (num) {
+                case 1:
+                    day = "Sunday";
+                    break;
+                case 2:
+                    day = "Monday";
+                    break;
+                case 3:
+                    day = "Tuesday";
+                    break;
+                case 4:
+                    day = "Wednesday";
+                    break;
+                case 5:
+                    day = "Thursday";
+                    break;
+                case 6:
+                    day = "Friday";
+                    break;
+                case 7:
+                    day = "Saturday";
+                    break;
+                default:
+                    day = "Invalid input! Please enter a number between 1 and 7.";
+            }
+
+            document.getElementById("output").textContent = "Day: " + day;
+        }
+    </script>
+    <h2>Click the Button for Stock Alert Tip</h2>
+
+    <button onclick="showAlert()">Get Stock Alert Tip</button>
+
+    <script>
+        function showAlert() {
+            alert("Set stock alerts using your broker's app or TradingView.");
+        }
+    </script>
+</body>
+</html>
